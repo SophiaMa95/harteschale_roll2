@@ -1,12 +1,11 @@
 {
   "id": "harteschale-rollable",
   "title": "Harteschale – Rollbare Charakterbögen",
-  "description": "Interaktiver Grund-Charakterbogen für Harteschale/DSA. Manuelle Werteingabe, Talent-, Waffen- und Zauberwürfe mit Chat-Ausgabe.",
+  "description": "Interaktiver Grund-Charakterbogen für Harteschale/DSA mit manueller Werteingabe und rollbaren Proben.",
   "version": "0.2.0",
   "compatibility": {
-    "minimum": "12",
-    "verified": "13",
-    "maximum": "13"
+    "minimum": "14",
+    "verified": "14"
   },
   "authors": [
     {
