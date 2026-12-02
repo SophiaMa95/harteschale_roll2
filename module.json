@@ -1,11 +1,12 @@
 {
   "id": "harteschale-rollable",
+  "type": "module",
   "title": "Harteschale – Rollbare Charakterbögen",
   "description": "Interaktiver Grund-Charakterbogen für Harteschale/DSA mit manueller Werteingabe und rollbaren Proben.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "compatibility": {
     "minimum": "14",
-    "verified": "14"
+    "verified": "14.115"
   },
   "authors": [
     {
@@ -13,16 +14,12 @@
     }
   ],
   "url": "https://github.com/SophiaMa95/harteschale_roll2",
-  "download": "https://github.com/SophiaMa95/harteschale_roll2/releases/download/v0.2.0/harteschale-rollable-0.2.0.zip",
+  "manifest": "https://raw.githubusercontent.com/SophiaMa95/harteschale_roll2/main/module.json",
+  "download": "https://github.com/SophiaMa95/harteschale_roll2/releases/download/v0.2.1/harteschale-rollable-0.2.1.zip",
   "esmodules": [
     "scripts/main.js"
   ],
   "styles": [
     "styles/harteschale.css"
-  ],
-  "documentTypes": {
-    "Actor": {
-      "character": {}
-    }
-  }
+  ]
 }
